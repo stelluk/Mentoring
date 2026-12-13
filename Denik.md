@@ -680,12 +680,11 @@ Vrať kompletní HTML kód, který lze uložit jako Canvas.html a otevřít př�
 
 - **Výsledek** Stejne jako SVG (Stranka se opravdu otevrela v prohlizeci, zaroven jdou zvolit presne jednotlive svaly, ktery se zvyrazni. Nevyhoda je ze svaly se prekryvaji a neni uplne zretelne z obrazku co to je.) Ale nevyhoda pri zvetseni dochazi ke ztrate kvality.
   
-- **Co bylo potřeba potom**
-- **Chyba**
-- **Kategorie**
-- **Commit**
 
-  # Záznam č. 1:
+- **Kategorie** A
+
+
+  # Záznam č. 2:
 - **Datum,čas** - 11.12.
 - **Požadavek** - AI vygeneruje kód pro obličej s mimickými svaly, kde každý sval musí být samostatný element, který se dá označit, barevně se označí.
 - 
@@ -701,5 +700,66 @@ Požadavky:
 - Nepoužívej externí knihovny.
 
 - **Odpověď AI** <img width="1161" height="651" alt="Screenshot 2026-12-11 at 19 56 12" src="https://github.com/user-attachments/assets/9e6b6059-0793-4eaf-89b8-e775b44c4ac9" />
-- **Výsledek** Čekala jsem jiný styl, ale to znamená, že nebyl dostatečně podrobně popsaný.
+- **Výsledek** AI vygenerovala kod, ktery jsem predala do Visual Studio Code, splnilo se, ze kazdy sval je vlastni element, na kazdy sval se da kliknout, meni se barvy, funguje v beznem webovem prohlizeci.
+- **Chyba** Čekala jsem jiný umelecky styl, ale to znamená, že nebyl dostatečně podrobně popsaný. Svaly jsou na správnym místě, v pristim kroce jich pridam vic, tim se zaroven i zaplni prazdna mista mezi svaly.
+- **Kategorie**
+- 
+
+  # Záznam č. 3:
+  - **Datum,čas** - 13.12.
+  - **Požadavek** AI vygeneruje upravenej kod, (predchoziho kodu ze zaznamu č. 2). Upravi se styl, pridaji se svaly a zaplni se misto mezi tim. Zaroven ted jsem poprvy, pouzila funkci "Think".
+  - **Prompt** Vytvoř kód pro samostatnou webovou aplikaci v jednom HTML souboru, který můžu vložit do Visual Studio která pomocí SVG znázorňuje oblicej a na nem mimicke svaly: sval čelní, kruhový sval oční, sval spankový, svrašťovač obočí, sval nosní, kruhový sval ústní, šlacha klenby lebční, zdvihač horního rtu a nosního křídla, malý sval lícní, velký sval lícní, zevní sval žvýkací, svaly ušního boltce (musculus auricularis anterior, musculus auricularis superior, musculus auricularis posterior), sval trubačský, sval bradový ve stylu Moderní digitální a 2D vizualizace (Vyznačuje se fotorealistickým nasvícením, průhlednými vrstvami tkání a výrazným barevným odlišením orgánových soustav.)
+
+
+Požadavky:
+- Každý sval musí být samostatný SVG element.
+- Na každý sval musí být možné kliknout.
+- Při najetí myší se sval barevně zvýrazní.
+- Po kliknutí se zobrazí český název svalu.
+- Vybraný sval zůstane zvýrazněný.
+- Aplikace musí fungovat v běžném webovém prohlížeči.
+- Nepoužívej externí knihovny.
+  - **Odpověď AI** <img width="1387" height="878" alt="Screenshot 2026-12-13 at 20 01 51" src="https://github.com/user-attachments/assets/71e1e12e-e858-4228-a7f1-24495ebb1e6b" />
+  - **Výsledek** AI vygenerovala kod, pridala vic svalu a zmenila styl. Zaroven jsou nove pridany vrstvy
+  - **Chyba** Umelecky styl je porad dost geometricky a nerealisticky.
+ 
+  # Záznam č. 4:  
+ - **Datum,čas** - 13.12.
+ - **Požadavek** Upravila jsem zadani stylu
+- **Prompt** Vytvoř kód pro samostatnou webovou aplikaci v jednom HTML souboru, který můžu vložit do Visual Studio která pomocí SVG znázorňuje oblicej a na nem mimicke svaly: sval čelní, kruhový sval oční, sval spankový, svrašťovač obočí, sval nosní, kruhový sval ústní, šlacha klenby lebční, zdvihač horního rtu a nosního křídla, malý sval lícní, velký sval lícní, zevní sval žvýkací, svaly ušního boltce (musculus auricularis anterior, musculus auricularis superior, musculus auricularis posterior), sval trubačský, sval bradový ve stylu jako realistickou anatomickou ilustraci v učebnicovém stylu, bez geometrickych tvarů.
+
+
+Požadavky:
+- Každý sval musí být samostatný SVG element.
+- Na každý sval musí být možné kliknout.
+- Při najetí myší se sval barevně zvýrazní.
+- Po kliknutí se zobrazí český název svalu.
+- Vybraný sval zůstane zvýrazněný.
+- Aplikace musí fungovat v běžném webovém prohlížeči.
+- Nepoužívej externí knihovny
+-
+-**Odpověď AI** <img width="1351" height="891" alt="Screenshot 2026-12-13 at 20 14 24" src="https://github.com/user-attachments/assets/09b6cac8-38a4-45ce-b941-e022adc6c203" />
+**Výsledek** Jednotlivy svaly zacinaj byt vice propojeny.
+**Chyba**  Hlava je ted sirsi. Nejde snimek priblizovat a oddalovat. Umelecky styl je porad dost jiny nez ocekavani, po vyhledavani vice informaci o SVG jsem zjistila, ze SVG  je matematicky konstruovaný a proto to vytvari geometricky tvary.
+
+ # Záznam č. 5:  
+ - **Datum,čas** - 13.12.
+ - **Požadavek** Snaha upravit zadani umeleckeho stylu.
+- **Prompt** Chci aby jsi úplně změnil umělecký styl mého již existujícího SVG obrazu, je zobrazen příliš geometricky, placatě a v cartoon stylu. Svaly vypadají až moc prostě, jsou to jednoduše vybarvený tvary. Chci zobrazení svalů změnit na tradický, realistický, vysoce detailní klasický medicínský atlas, podobný kresbám, který lze najít v učebnicích. Přestaň vytvářet znázornění svalů jako geometrický tvary. Překresli každý sval jednotlivě pomocí organických "Bézier paths". Každému svalu dej jeho charakteristický anatomický tvar, kontury, tloušťku a směr. Svaly by měli mít své přirozené nedokonalosti ve tvaru než perfektní geometrický tvary. Přidej i svalový vlákna, kde každý je trochu rozdílný aby se přílis neopakovali stejná, aby tomu dodávali přirozenost. Přidej i stíny a odlesky, aby to přidalo přirozený objem. Zanech správný vztah mezi sousedícími svaly. Zmeň paletu barev na: tlumená terakota, teplá červenohnědá, tlumená starorůžová, přirozené tělové odstíny, jemnou béžovou a krémovou, tmavší načervenalé stíny a pozadí změň na teplou slonovinovou barvu.
+Přitom nech projekt jako SVG. Zanech všechny interaktivní funkce. Zanech, že každý sval je individuální SVG element.
+
+- **Odpověď AI** <img width="1374" height="900" alt="Screenshot 2026-12-13 at 21 07 59" src="https://github.com/user-attachments/assets/7586a2da-cd38-408f-b125-95a094b2de4e" />
+- **Výsledek** Byla zmenena paleta barev, styl byl zmeneny na vice ucebnicovy styl. 
+- **Chyba** Predchozi uprava nedosahla pozadovaneho vysledku, tvary jsou porad prilis geometricke. Oci, nos, uši a pusa jsou prilis jednoduche. Musim pridat i moznost oddalit a priblizit.
+
+ # Záznam č. 5:  
+ - **Datum,čas** - 13.12.
+ - **Požadavek** Snaha upravit zadani umeleckeho stylu + pridani zoomovani
+ - **Prompt** Nestačí pouze upravit barvy a stíny. Musíš skutečně překreslit obrysy a strukturu KAŽDÉHO svalu. Nesmí se objevovat geometrické tvary. Smíš pouze používat organické tvary. Svaly musí mít přirozené, nepravidelné obrysy. Zmeň i to, aby se svaly napojovali tak jak mají napřiklad na vyznačené oči. Oči, pusu, nos změň podle toho jak vypadají na člověku.
+Přitom nech projekt jako SVG. Zanech všechny interaktivní funkce. Zanech, že každý sval je individuální SVG element. Přidej funkci možnost pomocí myši přibližovat a oddalovat.
+- **Odpověď AI**
+  <img width="1329" height="877" alt="Screenshot 2026-12-13 at 21 27 29" src="https://github.com/user-attachments/assets/3605c23d-1ab5-49a5-8080-dd240ba7e8f7" />
+
+
+
 

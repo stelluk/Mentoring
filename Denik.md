@@ -5,7 +5,7 @@
 - **Datum,čas** - *Pořadové číslo záznamu, datum a kolik času krok zabral*
 - **Požadavek** - *Kterého požadavku se týká*
 - **Prompt**
-- **Odpověď AI***
+- **Odpověď AI**
 - **Výsledek**
 - **Co bylo potřeba potom**
 - **Chyba**
@@ -684,3 +684,22 @@ Vrať kompletní HTML kód, který lze uložit jako Canvas.html a otevřít př�
 - **Chyba**
 - **Kategorie**
 - **Commit**
+
+  # Záznam č. 1:
+- **Datum,čas** - 11.12.
+- **Požadavek** - AI vygeneruje kód pro obličej s mimickými svaly, kde každý sval musí být samostatný element, který se dá označit, barevně se označí.
+- 
+- **Prompt** Vytvoř kód pro samostatnou webovou aplikaci v jednom HTML souboru, který můžu vložit do Visual Studio která pomocí SVG znázorňuje oblicej a na nem mimicke svaly: sval čelní, kruhový sval oční, sval štíhlý nosní, svrašťovač obočí, sval nosní, kruhový sval ústní, sval klenby lební, svaly ušního boltce (musculus auricularis anterior, musculus auricularis superior, musculus auricularis posterior), sval trubačský, sval bradový ve stylu Moderní digitální a 2D vizualizace. 
+
+Požadavky:
+- Každý sval musí být samostatný SVG element.
+- Na každý sval musí být možné kliknout.
+- Při najetí myší se sval barevně zvýrazní.
+- Po kliknutí se zobrazí český název svalu.
+- Vybraný sval zůstane zvýrazněný.
+- Aplikace musí fungovat v běžném webovém prohlížeči.
+- Nepoužívej externí knihovny.
+
+- **Odpověď AI** <img width="1161" height="651" alt="Screenshot 2026-12-11 at 19 56 12" src="https://github.com/user-attachments/assets/9e6b6059-0793-4eaf-89b8-e775b44c4ac9" />
+- **Výsledek** Čekala jsem jiný styl, ale to znamená, že nebyl dostatečně podrobně popsaný.
+
